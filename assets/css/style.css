@@ -1,0 +1,283 @@
+/* GENERALES */
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Neucha&display=swap');
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+h1 {
+    font-family: "Neucha", cursive;
+    font-size: 64px;
+    color: #686058;
+}
+
+h2 {
+    font-family: "Neucha", cursive;
+    font-size: 48px;
+    color: #686058;
+}
+
+h3 {
+    font-family: "Baloo 2", sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: #686058;
+}
+
+p {
+    font-family: "Baloo 2", sans-serif;
+    font-size: 24px;
+}
+
+/* NAVBAR */
+
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+a.nav-link {
+    color: #686058;
+    font-weight: 500;
+    padding: 10px 15px !important;
+    margin: 0 5px;
+    transition: all ease .4s;
+}
+
+a.nav-link:hover {
+    color: #F095CD !important;
+    text-decoration: underline 2px;
+    font-weight: 600;
+}
+
+a.nav-link:active {
+    color: #686058 !important;
+    background-color: #F095CD;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+li.nav-item {
+    border-right: solid 3px #FFC629;
+}
+
+li.nav-item:last-child {
+    border-right: none;
+}
+
+/* INICIO */
+
+.inicio {
+    background-color: #A1D683;
+    padding: 80px 100px;
+}
+
+.monos {
+    width: 350px;
+    height: auto;
+    border-radius: 50%;
+    background-color: white;
+}
+
+/* MARQUEE */
+.marquee {
+    overflow: hidden;
+    background-color: #FFC629;
+    padding: 15px 0;
+}
+
+.marquee-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: scroll-infinito 18s linear infinite;
+}
+
+.marquee-item {
+    flex-shrink: 0;
+    padding: 0 30px;
+}
+
+.marquee-item h2 {
+    margin: 0;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.marquee-item img {
+    display: block;
+    width: 70px;
+}
+
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes scroll-infinito {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* NOSOTROS */
+.nosotros {
+    background-color: #F095CD;
+    color: white;
+    padding: 80px 100px;
+}
+
+.nosotros img {
+    width: 400px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+/* SERVICIOS */
+.servicios {
+    background-color: #686058;
+    color: white;
+    padding: 80px 100px;
+    ;
+}
+
+.servicios h2 {
+    color: white;
+    text-align: center;
+
+}
+
+.flip-card {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 1 / 1;
+    perspective: 1000px;
+    margin: 20px 0;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.yellow-front {
+    background: #FFC629;
+    color: #fff;
+}
+
+.yellow-back {
+    background: #FFC629;
+    color: #fff;
+    transform: rotateY(180deg);
+    text-align: center;
+}
+
+.green-front {
+    background: #A1D683;
+    color: #fff;
+}
+
+.green-back {
+    background: #A1D683;
+    color: #fff;
+    transform: rotateY(180deg);
+    text-align: center;
+}
+
+.pink-front {
+    background: #F095CD;
+    color: #fff;
+}
+
+.pink-back {
+    background: #F095CD;
+    color: #fff;
+    transform: rotateY(180deg);
+    text-align: center;
+}
+
+/* PORTAFOLIO */
+.portafolio {
+    color: #686058;
+    padding: 80px 100px;
+}
+
+/* CONTACTO */
+.contacto {
+    background-image: url(../img/contacto.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 80px 100px 400px;
+    text-align: left;
+}
+
+/* MEDIA QUIERY */
+
+/* Medium devices (less than 992px) */
+@media (max-width: 992px) {
+
+    .inicio,
+    .nosotros,
+    .servicios,
+    .portafolio,
+    .contacto {
+        padding: 40px 75px;
+
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+.monos {
+    width: 300px;
+    height: auto;
+}
+
+.nosotros img {
+    width: 350px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+}
+
+
+/* Small devices (less than 768px) */
+@media (max-width: 768px) {
+
+    li.nav-item {
+        border-top: solid 3px #FFC629;
+        border-right: none;
+    }
+
+    li.nav-item:first-child {
+        border-top: none;
+    }
+}
