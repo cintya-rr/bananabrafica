@@ -255,17 +255,17 @@ li.nav-item:last-child {
 /* Large devices (desktops, 992px and up) */
 @media (min-width: 992px) and (max-width: 1199.98px) {
 
-.monos {
-    width: 300px;
-    height: auto;
-}
+    .monos {
+        width: 300px;
+        height: auto;
+    }
 
-.nosotros img {
-    width: 350px;
-    height: auto;
-    margin: 0;
-    padding: 0;
-}
+    .nosotros img {
+        width: 350px;
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
 }
 
 
@@ -280,4 +280,64 @@ li.nav-item:last-child {
     li.nav-item:first-child {
         border-top: none;
     }
+
+    .contacto {
+        background-image: url(../img/contacto_responsive.webp);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 80px 100px 400px;
+    }
+}
+
+/* Extra small devices (less than 576px) */
+@media (max-width: 576px) {
+    .monos {
+        width: 150px;
+        height: auto;
+    }
+
+    .nosotros img {
+        width: 150px;
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        font-family: "Neucha", cursive;
+        font-size: 32px;
+        color: #686058;
+    }
+
+    h2 {
+        font-family: "Neucha", cursive;
+        font-size: 24px;
+        color: #686058;
+    }
+
+    h3 {
+        font-family: "Baloo 2", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        color: #686058;
+    }
+
+    p {
+        font-family: "Baloo 2", sans-serif;
+        font-size: 12px;
+    }
+
+    .inicio,
+    .nosotros,
+    .servicios,
+    .portafolio,
+    .contacto {
+        padding: 20px 15px;
+
+    }
+
+    .marquee {
+        padding: 0;
+    } 
 }
