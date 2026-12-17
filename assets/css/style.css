@@ -29,6 +29,7 @@ h3 {
 p {
     font-family: "Baloo 2", sans-serif;
     font-size: 24px;
+    margin: 0 !important;
 }
 
 /* NAVBAR */
@@ -359,7 +360,6 @@ li.nav-item:last-child {
     }
        .servicios p{
         line-height: 1.2;
-        margin: 0 !important;
     }
 
     .flip-card {
