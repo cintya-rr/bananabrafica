@@ -358,8 +358,8 @@ li.nav-item:last-child {
         height: auto;
     }
        .servicios p{
-        font-weight: 14px;
-        line-height: 1.2;
+        font-size: 14px;
+        line-height: 1;
     }
 
     .flip-card {
