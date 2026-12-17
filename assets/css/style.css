@@ -359,6 +359,7 @@ li.nav-item:last-child {
     }
        .servicios p{
         line-height: 1.2;
+        margin: 0 !important;
     }
 
     .flip-card {
