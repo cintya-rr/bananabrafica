@@ -295,10 +295,11 @@ li.nav-item:last-child {
     .monos {
         width: 150px;
         height: auto;
+        margin:  0 60px !important;
     }
 
     .nosotros img {
-        width: 200px;
+        width: 250px;
         height: auto;
         margin: 0;
         padding: 0;
