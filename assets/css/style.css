@@ -1,5 +1,5 @@
 /* GENERALES */
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Neucha&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Neucha&family=Pacifico&display=swap');
 
 html {
     scroll-behavior: smooth;
@@ -7,7 +7,7 @@ html {
 }
 
 h1 {
-    font-family: "Neucha", cursive;
+    font-family: "Pacifico", cursive;
     font-size: 64px;
     color: #686058;
 }
@@ -298,7 +298,7 @@ li.nav-item:last-child {
     }
 
     .nosotros img {
-        width: 150px;
+        width: 200px;
         height: auto;
         margin: 0;
         padding: 0;
