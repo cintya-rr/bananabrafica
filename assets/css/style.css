@@ -8,8 +8,9 @@ html {
 
 h1 {
     font-family: "Pacifico", cursive;
-    font-size: 64px;
+    font-size: 54px;
     color: #686058;
+    padding-bottom: 20px;
 }
 
 h2 {
@@ -250,6 +251,11 @@ li.nav-item:last-child {
         padding: 40px 75px;
 
     }
+
+    .servicios img{
+        width: 200px;
+        height: auto;
+    }
 }
 
 /* Large devices (desktops, 992px and up) */
@@ -287,6 +293,11 @@ li.nav-item:last-child {
         background-repeat: no-repeat;
         background-size: cover;
         padding: 80px 100px 400px;
+    } 
+
+     .servicios img{
+        width: 150px;
+        height: auto;
     }
 }
 
@@ -295,8 +306,7 @@ li.nav-item:last-child {
     .monos {
         width: 150px;
         height: auto;
-        margin:  0 60px !important;
-    }
+        }
 
     .nosotros img {
         width: 250px;
@@ -306,9 +316,10 @@ li.nav-item:last-child {
     }
 
     h1 {
-        font-family: "Neucha", cursive;
+        font-family: "Pacifico", cursive;
         font-size: 32px;
         color: #686058;
+        padding-bottom: 10px;
     }
 
     h2 {
@@ -326,7 +337,7 @@ li.nav-item:last-child {
 
     p {
         font-family: "Baloo 2", sans-serif;
-        font-size: 12px;
+        font-size: 16px;
     }
 
     .inicio,
@@ -341,4 +352,18 @@ li.nav-item:last-child {
     .marquee {
         padding: 0;
     } 
+
+     .servicios img{
+        width: 120px;
+        height: auto;
+    }
+
+    .flip-card {
+    width: 100%;
+    max-width: 200px;
+    min-width: 150px;
+    aspect-ratio: 1 / 1;
+    perspective: 1000px;
+    margin: 10px 0;
+}
 }
