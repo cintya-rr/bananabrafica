@@ -357,11 +357,15 @@ li.nav-item:last-child {
         width: 120px;
         height: auto;
     }
+       .servicios p{
+        font-weight: 14;
+        line-height: 1.2;
+    }
 
     .flip-card {
     width: 100%;
     max-width: 200px;
-    min-width: 150px;
+    min-width: 180px;
     aspect-ratio: 1 / 1;
     perspective: 1000px;
     margin: 10px 0;
