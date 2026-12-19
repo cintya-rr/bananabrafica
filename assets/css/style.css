@@ -53,6 +53,7 @@ a.nav-link:hover {
     font-weight: 600;
 }
 
+a.nav-link.active,
 a.nav-link:active {
     color: #686058 !important;
     background-color: #F095CD;
@@ -229,14 +230,92 @@ li.nav-item:last-child {
     padding: 80px 100px;
 }
 
+/* Botones */
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 2rem;
+    flex-wrap: wrap;
+
+}
+
+.btn {
+    padding: 10px 20px;
+    border: solid #FFC629 2px;
+    background-color: #fff;
+    border-radius: 0;
+    color: #686058;
+    font-weight: 500;
+    transition: all ease .4s;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+    border: solid #FFC629 2px; 
+    color: #F095CD !important;
+    background-color: #fff !important;
+    text-decoration: underline 2px;
+    font-weight: 600;
+    
+}
+
+.btn.activo {
+    border: solid #FFC629 2px;
+    background-color: #F095CD;
+    color: #686058;
+    font-weight: 600;
+    
+}
+
+/* Cuadrícula de la galería */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Clase para ocultar elementos filtrados */
+.item.oculto {
+    display: none;
+}
+
+
 /* CONTACTO */
 .contacto {
     background-image: url(../img/contacto.webp);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    padding: 80px 100px 400px;
+    max-width: 100%;
+    height: auto;
     text-align: left;
+    padding: 80px 100px;
+}
+
+.contacto label,
+button {
+    font-family: "Baloo 2", sans-serif;
+    font-size: 24px;
+    color: #686058;
+
+}
+
+.btn-banana {
+    color: #686058 !important;
+    background-color: #F095CD;
+    text-decoration: none;
+    font-weight: 600;
 }
 
 /* MEDIA QUIERY */
@@ -253,7 +332,7 @@ li.nav-item:last-child {
 
     }
 
-    .servicios img{
+    .servicios img {
         width: 200px;
         height: auto;
     }
@@ -294,9 +373,9 @@ li.nav-item:last-child {
         background-repeat: no-repeat;
         background-size: cover;
         padding: 80px 100px 400px;
-    } 
+    }
 
-     .servicios img{
+    .servicios img {
         width: 150px;
         height: auto;
     }
@@ -307,7 +386,7 @@ li.nav-item:last-child {
     .monos {
         width: 150px;
         height: auto;
-        }
+    }
 
     .nosotros img {
         width: 250px;
@@ -352,22 +431,23 @@ li.nav-item:last-child {
 
     .marquee {
         padding: 0;
-    } 
+    }
 
-     .servicios img{
+    .servicios img {
         width: 120px;
         height: auto;
     }
-       .servicios p{
+
+    .servicios p {
         line-height: 1.2;
     }
 
     .flip-card {
-    width: 100%;
-    max-width: 180px;
-    min-width: 150px;
-    aspect-ratio: 1 / 1;
-    perspective: 1000px;
-    margin: 10px 0;
-}
+        width: 100%;
+        max-width: 180px;
+        min-width: 150px;
+        aspect-ratio: 1 / 1;
+        perspective: 1000px;
+        margin: 10px 0;
+    }
 }
