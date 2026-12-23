@@ -17,6 +17,7 @@ h2 {
     font-family: "Neucha", cursive;
     font-size: 48px;
     color: #686058;
+    padding-bottom: 2%;
 }
 
 h3 {
@@ -81,6 +82,16 @@ li.nav-item:last-child {
     height: auto;
     border-radius: 50%;
     background-color: white;
+}
+
+.inicio i {
+    color: #686058;
+    padding: 1rem;
+    font-size: 30px;
+}
+
+.inicio a {
+    text-decoration: none;
 }
 
 /* MARQUEE */
@@ -224,83 +235,119 @@ li.nav-item:last-child {
     text-align: center;
 }
 
-/* PORTAFOLIO */
-.portafolio {
+/* PROYECTOS */
+.proyectos {
     color: #686058;
     padding: 80px 100px;
 }
 
-/* Botones */
-.filtros {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin: 2rem;
-    flex-wrap: wrap;
 
+
+/* Reseting */
+
+.container-fluid.cards {
+    transform-style: preserve-3d;
 }
 
-.btn {
-    padding: 10px 20px;
-    border: solid #FFC629 2px;
-    background-color: #fff;
-    border-radius: 0;
-    color: #686058;
-    font-weight: 500;
-    transition: all ease .4s;
-    transition: background-color 0.3s, color 0.3s;
+.container-fluid.cards .box{
+    position: relative;
+    width: 300px;
+    height: 300px;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    cursor: pointer;
 }
 
-.btn:hover {
-    border: solid #FFC629 2px; 
-    color: #F095CD !important;
-    background-color: #fff !important;
-    text-decoration: underline 2px;
-    font-weight: 600;
-    
-}
-
-.btn.activo {
-    border: solid #FFC629 2px;
-    background-color: #F095CD;
-    color: #686058;
-    font-weight: 600;
-    
-}
-
-/* Cuadrícula de la galería */
-.galeria {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 15px;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.item img {
+.container-fluid.cards .box .body{
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-    display: block;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: 0.9s ease-in-out;
 }
 
-/* Clase para ocultar elementos filtrados */
-.item.oculto {
-    display: none;
+.container-fluid.cards .box .body .imgContainer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+
+.container-fluid.cards .box .body .imgContainer img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0s 0.45s;
+}
+
+.container-fluid.cards .box:hover .body .imgContainer img{
+    transform: scaleX(-1);
+}
+
+.container-fluid.cards .box .body .content{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    color: #686058;
+    font-weight: 600;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transform: rotateY(180deg);
+}
+
+.container-fluid.cards .box:hover .body{
+    transform: rotateY(180deg);
+}
+
+.container-fluid.cards .box .body .content div{
+    transform-style: preserve-3d;
+    padding: 20px;
+    background: rgba(254, 197, 38, 0.8);
+    transform: translateZ(1px);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container-fluid.cards .box .body .content div h3{
+    letter-spacing: 1px;
 }
 
 
 /* CONTACTO */
 .contacto {
-    background-image: url(../img/contacto.webp);
+    position: relative;
+    display: flex;
+    align-items: center;
+    aspect-ratio: 5252 / 2010;
+    padding: 24px 27%;
+    text-align: left;
+    background-color: #FEC526;
+    /* 2ª capa: continúa el blanco/amarillo si el contenido llega a ser más alto que la imagen */
+    background-image: url(../img/contacto.webp), linear-gradient(to right, #fff 24.75%, #FEC526 24.75%);
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
-    max-width: 100%;
-    height: auto;
-    text-align: left;
-    padding: 80px 100px;
+    background-size: 100% auto, 100% 100%;
+}
+
+.contacto .container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 640px;
+    padding: 0;
 }
 
 .contacto label,
@@ -311,12 +358,35 @@ button {
 
 }
 
+.contacto label {
+    margin-bottom: 2px;
+}
+
+.contacto .alert {
+    font-size: 18px;
+}
+
 .btn-banana {
     color: #686058 !important;
     background-color: #F095CD;
     text-decoration: none;
     font-weight: 600;
 }
+
+
+/* FOOTER */
+footer i {
+    display: inline-flex;
+    color: #fff;
+    padding: .5rem;
+    font-size: 20px;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+
 
 /* MEDIA QUIERY */
 
@@ -326,8 +396,7 @@ button {
     .inicio,
     .nosotros,
     .servicios,
-    .portafolio,
-    .contacto {
+    .portafolio {
         padding: 40px 75px;
 
     }
@@ -335,6 +404,10 @@ button {
     .servicios img {
         width: 200px;
         height: auto;
+    }
+
+    .footer{
+        text-align: center;
     }
 }
 
@@ -367,12 +440,47 @@ button {
         border-top: none;
     }
 
+    /* Contacto en vertical: la imagen se parte en dos mitades (mono arriba, logo abajo)
+       ancladas a cada extremo; el amarillo del centro crece con el formulario
+       y ninguna de las dos ilustraciones se recorta. */
     .contacto {
-        background-image: url(../img/contacto_responsive.webp);
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        padding: 80px 100px 400px;
+        display: block;
+        aspect-ratio: auto;
+        background-image: none;
+        padding: 15% 9% 37%;
+    }
+     .contacto h2{
+        text-align: end !important;
+        padding-bottom: 20%;
+     }
+
+    .contacto::before,
+    .contacto::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 50%;
+        background: url(../img/contacto_responsive.webp) no-repeat;
+        background-size: 100% auto;
+    }
+
+    .contacto::before {
+        top: 0;
+        background-position: top;
+    }
+
+    .contacto::after {
+        bottom: 0;
+        background-position: bottom;
+    }
+
+    .contacto .container {
+        max-width: none;
+    }
+
+    .contacto label {
+        font-size: 18px;
     }
 
     .servicios img {
@@ -423,8 +531,7 @@ button {
     .inicio,
     .nosotros,
     .servicios,
-    .portafolio,
-    .contacto {
+    .portafolio {
         padding: 20px 15px;
 
     }

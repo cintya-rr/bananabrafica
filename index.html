@@ -19,6 +19,12 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 
+    <!-- BOOSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
     <!-- ESTILOS PROPIOS -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -50,7 +56,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="#portafolio">Portafolio</a>
+                            <a class="nav-link" href="#proyectos">Proyectos</a>
                         </li>
 
                         <li class="nav-item">
@@ -68,16 +74,22 @@
     <section class="inicio" id="inicio">
         <div class="container">
             <div class="row align-items-center justify-content-center g-3">
-                <div class="col-12 col-lg-4">
+                <div class="col-12 col-lg-4" data-aos="fade-right">
                     <img class=" monos shadow mx-auto d-block m-3" src="assets/img/inicio.png" alt="Banana Bráfica">
                 </div>
 
-                <div class="col-12 col-lg-6 text-center">
+                <div class="col-12 col-lg-6 text-center" data-aos="fade-left">
                     <h1 class="fw-bold">Banana Bráfica </h1>
                     <h2>Estudio de diseño gráfico</h2>
                     <h3>Un sabor en cada trazo</h3>
                     <br>
                     <h3>Contáctanos a través de</h3>
+
+                    <a href="https://www.facebook.com/banana.brafica" target="_blank"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/banana.brafica" target="_blank"><i
+                            class="bi bi-instagram"></i></a>
+                    <a href="tel:+525551720151"><i class="bi bi-whatsapp" target="_blank"></i></a>
+                    <a href="mailto:banana.brafica@gmail.com"><i class="bi bi-envelope-fill" target="_blank"></i></a>
                 </div>
             </div>
         </div>
@@ -140,7 +152,7 @@
     <section class="nosotros" id="nosotros">
         <div class="container">
             <div class="row align-items-center justify-content-center">
-                <div class="col-12 col-lg-7">
+                <div class="col-12 col-lg-7" data-aos="flip-left">
                     <h2 class="text-center p-3 ">¿Quiénes somos?</h2>
                     <p>Banana Bráfica es un estudio de diseño multidisciplinario que busca darle valor agregado al
                         proyecto que solicite nuestros servicios, a través del fortalecimiento de su imagen. Nuestra
@@ -148,7 +160,7 @@
                         marca, para atraer a su público objetivo y lograr un vínculo entre ambos.</p>
                 </div>
 
-                <div class="col-12 col-lg-5">
+                <div class="col-12 col-lg-5" data-aos="flip-right">
                     <img class="mx-auto d-block p-3" src="assets/img/nosotros.png" alt="Banana Bráfica">
                 </div>
             </div>
@@ -252,92 +264,301 @@
         </div>
     </section>
 
-    <!--PORTAFOLIO-->
-    <section class="portafolio" id="portafolio">
+    <!--PROYECTOS-->
+    <section class="proyectos" id="proyectos">
         <div class="container">
-            <h2 class="text-center">Portafolio</h2>
+            <h2 class="text-center"> Nuestros proyectos </h2>
+            <div class="container-fluid cards d-flex justify-content-center flex-wrap">
 
-            <!-- Botones de filtro -->
-            <div class="filtros">
-                <button class="btn activo" data-filter="todos">Todos</button>
-                <button class="btn" data-filter="identidad">Identidad</button>
-                <button class="btn" data-filter="publicidad">Publicidad</button>
-                <button class="btn" data-filter="redes-sociales">Redes sociales</button>
-                <button class="btn" data-filter="editorial">Editorial</button>
-                <button class="btn" data-filter="fotografia">Fotografía</button>
-                <button class="btn" data-filter="web">Web</button>
-            </div>
+                <!-- CARD 01 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-baboracha-2.webp" alt="BaboRachaGo">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">BaboRacha Go</h3>
+                                <p class="fs-6">Negocio especializado en la importación de productos
+                                    asiáticos enfocados en el K-pop.
+                                    <br>
+                                    El isologo diseñado para la marca combina modernidad y accesibilidad, integrando
+                                    elementos visuales que transmiten confianza y seguridad.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-            <!-- Contenedor de la galería -->
-            <div class="galeria">
-                <div class="item" data-category="redes-sociales">
-                    <img src="assets/img/dra-kary-m1.png" alt="Redes sociales ">
+                <!-- CARD 02 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-bahan-2.webp" alt="Bahan">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">BAHAN</h3>
+                                <p class="fs-6">Empresa de Dieño de Interiores que busca resaltar la estética
+                                    natural y orgánica de la arquitectura, con la que se desarolló el siguiente isologo
+                                    para representalos.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="item" data-category="arquitectura">
-                    <img src="https://picsum.photos" alt="Edificio">
+
+                <!-- CARD 03 -->
+                <div class="box">
+                    <div class="body">
+
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-bastians-1.webp" alt="Bastian ́s">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Bastian ́s </h3>
+                                <p class="fs-6"> Es un podcast dedicado a explorar y discutir sobre música. Para este
+                                    proyecto, se desarrolló la imagen de perfil y toda la identidad visual en redes
+                                    sociales, incluyendo plantillas y destacados. </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="item" data-category="tecnologia">
-                    <img src="https://picsum.photos" alt="Laptop">
+
+                <!-- CARD 04 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-dra-kary-2.webp" alt="Dra Kary Pacheco">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Dra. Kary Pacheco</h3>
+                                <p class="fs-6">Se realizó el imagotipo para un consultorio dental especializado en
+                                    odontopediatría, enfocado en ofrecer un ambiente amigable y seguro tanto para los
+                                    pequeños pacientes como para sus familias.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="item" data-category="naturaleza">
-                    <img src="https://picsum.photos" alt="Cascada">
+
+                <!-- CARD 05 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-ecoarti-3.webp" alt="Ecoarti">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Ecoarti</h3>
+                                <p class="fs-6">Consultorio médico especializado en el diagnóstico y tratamiento de
+                                    enfermedades osteoarticulares, así como en terapias emocionales y alternativas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="item" data-category="arquitectura">
-                    <img src="https://picsum.photos" alt="Castillo">
+
+                <!-- CARD 06 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-forma-1.webp" alt="FORMA">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">FORMA</h3>
+                                <p class="fs-6">Negocio dedicado a la construcción y diseño. El isologo diseñado refleja
+                                    seriedad y formalidad, con un estilo moderno. </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="item" data-category="tecnologia">
-                    <img src="https://picsum.photos" alt="Escritorio">
+
+                <!-- CARD 07 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-kaffa-1.webp" alt="Kaffa café">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Kaffa café</h3>
+                                <p class="fs-6">Se diseñó la imagen para una cafetería ubicada en Playa del Carmen que
+                                    busca innovar en el mercado ofreciendo una experiencia única tanto en el consumo de
+                                    café como en la comodidad de su servicio drive-thru.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- CARD 08 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-luna-cronos-1.webp" alt="Luna Cronos Autumn">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Luna Cronos Autumn</h3>
+                                <p class="fs-6">Es un estudio dedicado a la creación de animaciones con un estilo único.
+                                    Para reflejar esta estética, se diseñó un logotipo que combina elementos visuales
+                                    alusivos al tono que caracteriza al estudio. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 09 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-lunali-1.webp" alt="Lunali">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Lunali</h3>
+                                <p class="fs-6">Lunali es un spa especializado en tratamientos faciales y corporales. El
+                                    imagotipo diseñado refleja una conexión entre lo natural y lo femenino</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 10 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-mdm-1.webp" alt="MDM">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">MDM</h3>
+                                <p class="fs-6">Empresa comprometida con brindar servicios de mantenimiento industrial.
+                                    El logotipo busca comunicar innovación, modernidad y eficiencia en cada proceso.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 11 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-pangeos-1.webp" alt="Pangeos">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">Pangeos</h3>
+                                <p class="fs-6">Plataforma dedicada al análisis geoestadístico. El logotipo transmite
+                                    seriedad y modernidad, alineándose con la identidad de instituciones
+                                    gubernamentales, mientras que la elección de colores y elementos gráficos refuerza
+                                    su carácter científico y tecnológico.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 12 -->
+                <div class="box">
+                    <div class="body">
+                        <!-- FRENTE -->
+                        <div class="imgContainer">
+                            <img src="assets/img/mkp-dgb-1.webp" alt="DGB">
+                        </div>
+                        <!-- VUELTA -->
+                        <div class="content d-flex flex-column align-items-center justify-content-center">
+                            <div>
+                                <h3 class="fs-5">DGB</h3>
+                                <p class="fs-6">Se diseñaron diversas identidaes y sitios web de plataformas educativas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
+
+
+
 
     <!--CONTACTO-->
     <section class="contacto" id="contacto">
         <div class="container">
             <h2 class="text-center">Contacto</h2>
-            <div class="row justify-content-center">
-                <div class="col-8 col-lg-8">
-                    <form id="formulario" class="row g-3 justify-content-center">
-                        <div class="col-md-4">
-                            <label class="form-label" for="nombre">Nombre</label>
-                            <input class="form-control" id="nombre" name="nombre" type="text" required>
-                        </div>
-                        <div class="col-md-4">
-                            <label class="form-label" for="correo">Correo</label>
-                            <input class="form-control" id="correo" name="correo" type="email" required>
-                        </div>
-                        <div class="col-8">
-                            <label class="form-label" for="mensaje">Mensaje</label>
-                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
-                        </div>
-                        <div class="col-8">
-                            <button class="btn btn-banana" type="submit">Enviar</button>
-                        </div>
-                    </form>
-                    <p class="alert alert-success mt-3 d-none" id="aviso" role="status">Recibimos tu mensaje. Te
-                        escribimos pronto.</p>
+            <form id="formulario" class="row g-3" novalidate>
+                <div class="col-md-6">
+                    <label class="form-label" for="nombre">Nombre</label>
+                    <input class="form-control" id="nombre" name="nombre" type="text" autocomplete="name" required>
+                    <div class="invalid-feedback">Escribe tu nombre.</div>
                 </div>
-            </div>
+                <div class="col-md-6">
+                    <label class="form-label" for="correo">Correo</label>
+                    <input class="form-control" id="correo" name="correo" type="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Escribe un correo válido.</div>
+                </div>
+                <div class="col-12">
+                    <label class="form-label" for="mensaje">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="3" required></textarea>
+                    <div class="invalid-feedback">Cuéntanos en qué te podemos ayudar.</div>
+                </div>
+                <input type="text" name="_honey" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="col-12">
+                    <button class="btn btn-banana" type="submit">Enviar</button>
+                </div>
+            </form>
+            <p class="alert alert-success mt-3 d-none" id="aviso" role="status">Recibimos tu mensaje. Te
+                escribimos pronto.</p>
+            <p class="alert alert-danger mt-3 d-none" id="avisoError" role="alert">No pudimos enviar tu mensaje.
+                Inténtalo de nuevo o escríbenos a banana.brafica@gmail.com.</p>
         </div>
     </section>
-    </div>
+
     <!-- FOOTER -->
     <footer class="bg-dark text-white py-4">
         <div class="container">
-            <div class="row g-3">
-                <div class="col-12 text-center ">
+            <div class="row">
+                <div class="col-12 col-md-6">
                     <strong>Banana Bráfica </strong>
                     <p class="mb-0 small text-white-50">Un sabor en cada trazo </p>
                     <p class="small text-white-50 mt-4 mb-0">© <span id="anio"></span> Banana Bráfica</p>
                 </div>
+
+                <div class="col-12 col-md-6 text-end">
+                    <strong>Contáctanos a través de</strong>
+                    <br>
+                    <a href="https://www.facebook.com/banana.brafica" target="_blank"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/banana.brafica" target="_blank"><i
+                            class="bi bi-instagram"></i></a>
+                    <a href="tel:+525551720151"><i class="bi bi-whatsapp" target="_blank"></i></a>
+                    <a href="mailto:banana.brafica@gmail.com"><i class="bi bi-envelope-fill" target="_blank"></i></a>
+                </div>
             </div>
-        </div>
     </footer>
-
-
-
-    </section>
 
 
     <!-- BOOSTRAP JS -->
@@ -348,6 +569,9 @@
     <!-- jQuery Core 3.8.0 -->
     <script src="https://code.jquery.com/jquery-3.5.1.js"
         integrity="sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=" crossorigin="anonymous"></script>
+
+    <!-- AOS  -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
 
     <!-- JS PROPIO  -->
     <script src="assets/js/main.js"></script>
